@@ -438,6 +438,7 @@ Hello community, welcome to passionate. Here we will discover amazing ressources
 - [Mathematics](https://github.com/ubavic/awesome-interactive-math) - Maths resources
 - [Awesome falsehood](https://github.com/kdeldycke/awesome-falsehood) - A curated list of falsehoods programmers believe in
 - [Awesome](https://github.com/sindresorhus/awesome) - Awesome lists about all kinds of interesting topics
+- [Server world](https://www.server-world.info) - share more topics about infra with learn-by-doing approach
 
 
 ## Articles and Blogs
